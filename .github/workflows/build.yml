@@ -25,7 +25,7 @@ jobs:
           gradle-version: 7.4.2
 
       - name: Build extension
-        run: gradle make
+        run: gradle make --stacktrace
 
       - name: Upload extension
         uses: actions/upload-artifact@v4
